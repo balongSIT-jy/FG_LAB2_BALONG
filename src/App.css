@@ -1,0 +1,16 @@
+body {
+  background-color: rgb(240, 210, 215);
+  font-family: 'Times New Roman';
+  padding: 10px;
+  color: black;
+ 
+}
+
+h1 {
+text-align: center;
+margin: 60px;
+}
+p {
+  margin: 10px;
+  font-size: 25px;
+}
